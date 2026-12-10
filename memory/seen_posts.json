@@ -3848,5 +3848,15 @@
     "status": "skipped",
     "issue_url": null,
     "notes": ""
+  },
+  {
+    "url": "https://help.galaxyproject.org/t/17666",
+    "title": "You are also welcome to share a link to the Workflow Invocation as that would provide everything all at once – the workf",
+    "forum": "Galaxy Help Forum",
+    "date_seen": "2026-12-10",
+    "relevance_score": 0,
+    "status": "skipped",
+    "issue_url": null,
+    "notes": ""
   }
 ]
